@@ -1,0 +1,45 @@
+.s3-card {
+  background: rgba(245,166,35,0.06);
+  border: 2px solid rgba(245,166,35,0.3);
+  border-radius: var(--radius);
+  overflow: hidden;
+  max-width: 800px;
+  box-shadow: 0 0 40px rgba(245,166,35,0.05);
+}
+
+.s3-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(245,166,35,0.15);
+  background: rgba(245,166,35,0.08);
+}
+
+.chairman-badge {
+  font-size: 0.85em;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.chairman-model {
+  font-size: 0.8em;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+
+.s3-card-body {
+  padding: 20px;
+  font-size: 0.95em;
+  line-height: 1.7;
+}
+
+.s3-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 60px;
+  color: var(--gold);
+  font-size: 0.95em;
+}
